@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SecondProject/SecondProject.csproj" Id="bd743f62-e187-418b-b11c-bde23899ecb6" />
+  <Project Path="LabOopsQuestions.csproj" />
+</Solution>
