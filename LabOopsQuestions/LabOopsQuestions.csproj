@@ -5,7 +5,7 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	  <StartupObject>LabOopsQuestions.DelDemo</StartupObject>
+	  <StartupObject>LabOopsQuestions.LambdaCircle</StartupObject>
   </PropertyGroup>
 
 </Project>
