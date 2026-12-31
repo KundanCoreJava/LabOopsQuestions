@@ -5,7 +5,7 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	  <StartupObject>LabOopsQuestions.StackPopPush</StartupObject>
+	  <StartupObject>LabOopsQuestions.ArrayListEx4</StartupObject>
   </PropertyGroup>
 
 </Project>
