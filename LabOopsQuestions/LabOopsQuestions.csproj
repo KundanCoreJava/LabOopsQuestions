@@ -5,7 +5,7 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	  <StartupObject>LabOopsQuestions.LambdaCircle</StartupObject>
+	  <StartupObject>LabOopsQuestions.StackPopPush</StartupObject>
   </PropertyGroup>
 
 </Project>
